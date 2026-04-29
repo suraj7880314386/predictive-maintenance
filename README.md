@@ -61,7 +61,7 @@ A predictive maintenance system using **Random Forest** and **XGBoost** models o
 
 ```bash
 # Clone
-git clone https://github.com/yourusername/predictive-maintenance.git
+git clone https://github.com/suraj7880314386/predictive-maintenance.git
 cd predictive-maintenance
 
 # Install
